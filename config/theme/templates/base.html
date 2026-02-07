@@ -1,0 +1,40 @@
+{% load static tailwind_tags %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CCTV Pelayanan Deliserdangsehat</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {% tailwind_css %}
+</head>
+<!DOCTYPE html>
+
+<body class="bg-gray-900 p-5">
+
+<div class="container mx-auto">
+
+  <h1 class="text-white text-xl mb-4">Monitoring CCTV</h1>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+    <div class="bg-black p-2 rounded">
+      <video class="w-full h-56" controls autoplay muted>
+        <source src="http://127.0.0.1:8888/cam1/index.m3u8">
+      </video>
+      <div class="text-white text-center">Kamera 1</div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
+
+</body>
+</html>
+
+
+
+

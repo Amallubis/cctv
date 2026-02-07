@@ -1,0 +1,4 @@
+paths:
+  cam1:
+    source: rtsp://admin:adm1nCCtv1203!@10.0.16.227/stream
+

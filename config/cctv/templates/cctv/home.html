@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block contents %}
+<div class="container mx-auto">
+
+  <h1 class="text-white text-2xl mb-4">CCTV PELAYANAN DELI SERDANG SEHAT</h1>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+
+    {% for cam in cameras %}
+    <div class="bg-black p-2 rounded">
+      <video id="{{ cam.id }}" class="w-full h-56" autoplay muted playsinline></video>
+      <div class="text-white text-center mt-2">{{ cam.name }}</div>
+    </div>
+    {% endfor %}
+
+  </div>
+
+</div>
+{% endblock contents %}
